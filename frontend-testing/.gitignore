@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Testing coverage outputs
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

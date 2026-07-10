@@ -1,0 +1,6 @@
+{
+  "name": "Frontend Unit Testing with Jest",
+  "description": "An interactive learning playground and full task manager that demonstrates frontend unit testing with Jest, Babel, and jsdom. Includes terminal test execution and live coverage visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
